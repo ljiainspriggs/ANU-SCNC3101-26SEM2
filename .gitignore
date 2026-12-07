@@ -19,9 +19,11 @@ __pycache__/
 *.warn
 
 # exceptions
-!3_spectroscopic_xmatch/GSPSPEC_input_catalogue.csv
-!4_ages/GSPSPEC_dnu_output_FIRST2923.csv
-!4_ages/GSPSPEC_dnu_output.csv
+!3_spectroscopic_xmatch/APOGEE_prebasta.csv
+!3_spectroscopic_xmatch/GALAH_prebasta.csv
+!4_ages/logs/*.ascii
+!4_ages/logs/*.err
+!4_ages/logs/*.warn
 !figures/*.png
 !old_results/*.png
 !TESTING/figures/*.png

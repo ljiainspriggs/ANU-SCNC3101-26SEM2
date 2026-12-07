@@ -38,7 +38,7 @@ def _apply_layout_defaults():
         "lines.linewidth": 2.0,
         "lines.markersize": 6,
         "scatter.marker": "^",
-        "lines.marker": "^",
+        "lines.marker": "",
         "grid.linewidth": 0.6,
         "grid.alpha": 0.2,
     })
