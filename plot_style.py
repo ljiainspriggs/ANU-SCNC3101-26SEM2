@@ -1,7 +1,8 @@
 import inspect
 import matplotlib.pyplot as plt
-from matplotlib.colors import LinearSegmentedColormap, to_rgb, to_rgba, LogNorm
+from matplotlib.colors import LinearSegmentedColormap, to_rgb, to_rgba, LogNorm, Normalize
 from matplotlib.ticker import ScalarFormatter, NullFormatter, PercentFormatter, FuncFormatter
+from matplotlib.cm import ScalarMappable
 import seaborn as sns
 
 
